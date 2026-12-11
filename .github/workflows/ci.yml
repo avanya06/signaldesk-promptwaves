@@ -1,0 +1,20 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pip install ruff pytest-cov hypothesis
+      - run: ruff check .
+      - run: pytest --cov=signaldesk --cov=api --cov-report=term
+      - name: Attack suite pass rate
+        run: python scripts/attack_report.py | tee -a "$GITHUB_STEP_SUMMARY"

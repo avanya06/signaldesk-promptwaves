@@ -1,0 +1,1 @@
+# The Vercel function is standard-library only. Intentionally empty so Vercel does not install the root requirements.txt (Streamlit/pandas).

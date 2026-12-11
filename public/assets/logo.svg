@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SignalDesk logo">
+  <rect x="4" y="4" width="120" height="120" rx="10" fill="#D46500" stroke="#33334A" stroke-width="6"/>
+  <!-- mosaic ring (tesserae) -->
+  <circle cx="64" cy="64" r="53" fill="none" stroke="#33334A" stroke-width="6" stroke-dasharray="7 3.4" stroke-linecap="butt"/>
+  <!-- 8-point star -->
+  <g transform="translate(64 64)">
+    <rect x="-38" y="-38" width="76" height="76" fill="#FFC833" stroke="#33334A" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-38" y="-38" width="76" height="76" fill="#FFC833" stroke="#33334A" stroke-width="5" stroke-linejoin="round" transform="rotate(45)"/>
+    <circle r="29" fill="#33334A"/>
+    <circle r="25" fill="#EBE8DC"/>
+    <circle r="25" fill="none" stroke="#5B6FD0" stroke-width="3" stroke-dasharray="5 3"/>
+  </g>
+  <!-- signal wave cutting through the noise -->
+  <path d="M42 66 C48 66 50 50 56 50 S62 80 68 80 S74 58 78 58 S82 64 86 64" fill="none" stroke="#33334A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="86" cy="64" r="4.5" fill="#D46500" stroke="#33334A" stroke-width="3"/>
+</svg>

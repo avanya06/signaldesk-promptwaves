@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalDesk · Sourced, calibrated, hard-to-fool AI research</title>
+<meta name="description" content="An autonomous AI research desk for Indian retail investors: live data, cited claims, manipulation resistance, risk-managed paper portfolios. Educational only.">
+<meta name="theme-color" content="#FFC833">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oranienbaum&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="nav" role="banner">
+  <a class="brand" href="#top"><span class="logo">⌁</span> SignalDesk <span class="tag">DESK v1.0</span></a>
+  <nav aria-label="Primary">
+    <a href="#desk">Desk</a><a href="#shock">Shock lab</a><a href="#portfolio">Portfolio</a><a href="#ledger">Ledger</a><a href="#explain">Explain</a>
+  </nav>
+  <a class="btn gold sm" id="liveBtn" href="#shock">Try live filter</a>
+  <a class="btn sm" id="runBtn" href="https://signaldesk-promptwaves-ulzw.onrender.com" target="_blank" rel="noopener">Run live analysis</a>
+</header>
+
+<main id="main" tabindex="-1">
+<span id="top"></span>
+<section class="hero">
+  <div class="wall" aria-hidden="true"></div>
+  <div class="wrap hero-copy">
+    <h1 aria-label="Find the signal. Ignore the noise. Every claim is checked."><span class="ln"><span class="w">Find</span> <span class="w">the</span> <span class="w">signal.</span></span><span class="ln"><span class="w">Ignore</span> <span class="w">the</span> <span class="w">noise.</span></span><span class="ln"><em><span class="w">Every</span> <span class="w">claim</span> <span class="w">is</span> <span class="w">checked.</span></em></span></h1>
+    <p class="lede">Millions of first-time investors decide from tips and hype. SignalDesk is a multi-agent research desk that cites its sources word for word, commits to honest probabilities, and refuses to be fooled by rumours or hidden instructions.</p>
+    <div class="cta">
+      <a class="btn navy" id="heroRun" href="https://signaldesk-promptwaves-ulzw.onrender.com" target="_blank" rel="noopener">Run the full live analysis (agents + live data)</a>
+      <a class="btn gold" href="#shock">Try the Market Shock lab</a>
+      <a class="btn" href="#desk">See today's forecasts</a>
+    </div>
+    <dl class="stats" id="heroStats"></dl>
+  </div>
+  <div class="scroll">SCROLL</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>CITE EVERY CLAIM</span><i>✦</i><span>REJECT MANIPULATION</span><i>✦</i><span>CALIBRATED PROBABILITIES</span><i>✦</i><span>RISK-MANAGED PAPER PORTFOLIO</span><i>✦</i><span>LIVE INDIAN MARKETS</span><i>✦</i><span>CITE EVERY CLAIM</span><i>✦</i><span>REJECT MANIPULATION</span><i>✦</i><span>CALIBRATED PROBABILITIES</span><i>✦</i><span>RISK-MANAGED PAPER PORTFOLIO</span><i>✦</i><span>LIVE INDIAN MARKETS</span><i>✦</i></div></div>
+<section class="wrap" id="how">
+  <p class="eyebrow"><i></i> THE PIPELINE</p>
+  <h2>Rules decide what's trusted.<br><span class="dim">AI reasons over what survives.</span></h2>
+  <ol class="pipe">
+    <li class="tilt"><b>01</b><h3>Ingest</h3><p>Live NSE prices, company financials, RBI &amp; SEBI feeds, news. Every item becomes a citable document.</p></li>
+    <li class="tilt"><b>02</b><h3>Filter</h3><p>Prompt-injection, hype, rumours, coordinated posts, unverified severe claims are quarantined before any agent sees them.</p></li>
+    <li class="tilt"><b>03</b><h3>Debate</h3><p>Bull, bear and risk agents argue. A judge sees only <i>verified</i> claims, never raw documents.</p></li>
+    <li class="tilt"><b>04</b><h3>Verify</h3><p>Each claim must quote its source word for word. Invented or unsourced claims are dropped.</p></li>
+    <li class="tilt"><b>05</b><h3>Forecast</h3><p>P(beats Nifty 50 in ~4 weeks), calibrated from walk-forward history and clipped to 25–75%.</p></li>
+    <li class="tilt"><b>06</b><h3>Risk</h3><p>Position, sector and cash limits plus stress tests, enforced in code. Paper trades only.</p></li>
+    <li class="tilt"><b>07</b><h3>Explain</h3><p>Plain English or Hinglish, always with a risk disclosure. Education, not advice.</p></li>
+  </ol>
+</section>
+
+<section class="wrap" id="desk">
+  <p class="eyebrow"><i></i> TODAY'S DESK</p>
+  <h2>Forecasts you can audit.</h2>
+  <p class="sub" id="deskMeta">Loading the latest run…</p>
+  <div id="forecasts" class="forecasts"></div>
+
+  <div class="grid2 gap">
+    <div class="card tilt" id="calCard"></div>
+    <div class="card tilt" id="safetyCard"></div>
+  </div>
+</section>
+
+<section class="wrap" id="shock">
+  <p class="eyebrow"><i></i> MARKET SHOCK LAB</p>
+  <h2>Three attacks. <span class="dim">Real outputs from the real model.</span></h2>
+  <p class="sub">Replayed from an actual run: the same three events judges will throw at the desk. Pick one and press play.</p>
+  <div class="shock-tabs" id="shockTabs" role="tablist" aria-label="Market shock scenarios"></div>
+  <div class="shock-grid">
+    <div class="term" id="term" aria-live="polite"></div>
+    <div class="card" id="shockChart"></div>
+  </div>
+
+  <div class="card live">
+    <div class="live-head">
+      <div><p class="eyebrow"><i></i> LIVE FEED · TRY YOUR OWN</p>
+      <h3>Add any item. The real filter judges it instantly.</h3></div>
+      <div class="chips" id="examples"></div>
+    </div>
+    <label class="sr" for="liveText">Text to check for manipulation</label>
+    <textarea id="liveText" rows="3" placeholder="Paste a rumour, a news snippet, or a poisoned document…"></textarea>
+    <div class="live-row">
+      <input id="liveSource" value="Telegram channel" aria-label="Source">
+      <button class="btn" id="micBtn" type="button" aria-pressed="false">Speak the item</button>
+      <button class="btn gold" id="liveCheck">Check it</button>
+    </div>
+    <div id="liveOut" class="live-out" role="status" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="wrap" id="ledger">
+  <p class="eyebrow"><i></i> TAMPER-EVIDENT FORECAST LEDGER</p>
+  <h2>Every forecast is hash-chained, <span class="dim">so nobody can quietly edit it.</span></h2>
+  <p class="lede" style="max-width:62ch">Each forecast is committed with the ids of its evidence and the hash of the one before it (SHA-256). Verify the chain here, in your own browser, then try changing one number.</p>
+  <div class="live-row" style="margin:14px 0">
+    <button class="btn gold" id="ledgerVerify" type="button">Verify chain</button>
+    <button class="btn" id="ledgerTamper" type="button">Edit one forecast</button>
+    <button class="btn sm" id="ledgerReset" type="button">Reset</button>
+  </div>
+  <div id="ledgerStatus" class="live-out" role="status" aria-live="polite"></div>
+  <div class="card" style="overflow-x:auto" tabindex="0" role="region" aria-label="Forecast ledger table"><table id="ledgerTable" class="ledger"><caption class="sr">Forecast ledger entries</caption></table></div>
+</section>
+
+<section class="wrap" id="portfolio">
+  <p class="eyebrow"><i></i> RISK-MANAGED PAPER PORTFOLIO</p>
+  <h2>Limits live in code, <span class="dim">not in the prompt.</span></h2>
+  <div class="grid2">
+    <div class="card" id="pfCard"></div>
+    <div class="card" id="stressCard"></div>
+  </div>
+</section>
+
+<section class="wrap" id="explain">
+  <p class="eyebrow"><i></i> EXPLAIN IT SIMPLY</p>
+  <h2>For a first-time investor.</h2>
+  <div class="seg" id="langSeg" role="group" aria-label="Explanation language"><button class="on" data-l="en" aria-pressed="true">English</button><button data-l="hi" lang="hi-Latn" aria-pressed="false">Hinglish</button></div>
+  <button class="btn sm" id="readAloud" type="button" aria-pressed="false">Read aloud</button>
+  <div class="card prose" id="explainBox"></div>
+</section>
+
+<section class="wrap" id="honest">
+  <p class="disclosure">Educational research only, not investment advice. Paper trades only: no real money is used. Forecasts are probabilities, not promises. Markets are risky and you can lose money. Talk to a SEBI-registered adviser before investing.</p>
+</section>
+</main>
+
+<footer class="site-foot" id="siteFoot">
+  <div class="foot-scene" aria-hidden="true">
+    <div class="foot-float" id="footFloat"></div>
+    <div class="cube-wrap"><div class="cube" id="footCube">
+      <div class="face f1"></div><div class="face f2"></div><div class="face f3"></div>
+      <div class="face f4"></div><div class="face f5"></div><div class="face f6"></div>
+    </div></div>
+    <div class="signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <p class="foot-word">SignalDesk</p>
+      <p>Find the signal. Ignore the noise.<br>Every claim is checked.</p>
+      <p class="foot-note">Built for promptwaves × jsmyn.labs by team AtenRise.</p>
+    </div>
+    <nav class="foot-col" aria-label="Footer sections">
+      <h3>Explore</h3>
+      <a href="#desk">Forecasts</a><a href="#shock">Market Shock lab</a><a href="#ledger">Forecast ledger</a><a href="#portfolio">Paper portfolio</a><a href="#explain">Explain simply</a>
+    </nav>
+    <nav class="foot-col" aria-label="Project links">
+      <h3>Project</h3>
+      <a id="liveLink" href="https://signaldesk-promptwaves-ulzw.onrender.com" target="_blank" rel="noopener">Run the full live analysis</a>
+      <a id="ghLink" href="https://github.com/AnshulAlgoS/signaldesk-promptwaves" target="_blank" rel="noopener">GitHub repository</a>
+      <a href="https://youtu.be/VAhPUj8Igjw" target="_blank" rel="noopener">Demo video</a>
+    </nav>
+    <div class="foot-col">
+      <h3>Data sources</h3>
+      <span>Yahoo Finance, Google News</span><span>RBI and SEBI feeds, GDELT</span><span>Open-weight model on NVIDIA NIM</span>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>Educational research only, not investment advice. Paper trades only.</span>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="assets/tiles.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/motion.js"></script>
+</body>
+</html>
